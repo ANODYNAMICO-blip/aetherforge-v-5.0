@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-accent-blue: #00f2ff;
+  --color-accent-gold: #f27d26;
+  --color-accent-violet: #bc13fe;
+  --color-dark-void: #050507;
+}
+
+@layer utilities {
+  .glow-text {
+    text-shadow: 0 0 10px rgba(0, 242, 255, 0.6);
+  }
+  .glow-text-orange {
+    text-shadow: 0 0 10px rgba(242, 125, 38, 0.6);
+  }
+  .glow-text-magenta {
+    text-shadow: 0 0 10px rgba(188, 19, 254, 0.6);
+  }
+  .glow-box {
+    box-shadow: 0 0 15px rgba(0, 242, 255, 0.12);
+  }
+  .glow-box-orange {
+    box-shadow: 0 0 15px rgba(242, 125, 38, 0.12);
+  }
+  .glow-box-magenta {
+    box-shadow: 0 0 15px rgba(188, 19, 254, 0.12);
+  }
+  .atmosphere-bg {
+    background-color: #050507;
+    background-image: 
+      radial-gradient(circle at 50% 50%, #1a1a2e 0%, transparent 70%),
+      radial-gradient(circle at 10% 90%, #301030 0%, transparent 40%),
+      radial-gradient(circle at 90% 10%, #103030 0%, transparent 40%);
+    background-attachment: fixed;
+  }
+  .glass-panel {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+}
+

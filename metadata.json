@@ -1,0 +1,6 @@
+{
+  "name": "Omega Aetherforge",
+  "description": "An omni-purpose creative engine interface and quantum variational hypothesis simulator featuring retrocausal annealing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
